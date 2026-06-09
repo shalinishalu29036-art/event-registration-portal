@@ -1,0 +1,116 @@
+Event Registration-portal
+
+1. Project Overview
+
+The Event Registration Portal is a web-based application that enables users to register for events online and allows administrators to manage event details, participant information, and registrations efficiently. The system provides a centralized platform for organizing and monitoring events.
+
+2. Problem Statement
+
+Manual event registration processes are time-consuming, prone to errors, and difficult to manage. There is a need for an automated system that simplifies event registration, participant management, and event tracking.
+
+ Objectives
+
+* To automate the event registration process.
+* To reduce manual paperwork and errors.
+* To provide easy access to event information.
+* To maintain participant records securely.
+* To improve event management efficiency.
+
+3. System Modules
+
+ 1. User Management Module
+
+Handles user registration, login, and profile management.
+
+ 2. Event Management Module
+
+Allows creation, updating, viewing, and deletion of events.
+
+ 3. Registration Module
+
+Manages participant registrations and registration status.
+
+ 4. Notification Module
+
+Sends registration confirmations and event updates.
+
+ 5. Reporting Module
+
+Generates reports related to participants and events.
+
+ 6. Admin Management Module
+
+Provides administrative control over users, events, and registrations.
+
+4. Features
+
+* User Registration and Login
+* Event Listing and Search
+* Online Event Registration
+* Registration Confirmation
+* Participant Management
+* Admin Dashboard
+* Report Generation
+* Notification System
+
+5. User Module
+
+* Register and log in to the system.
+* View available events.
+* Check event details.
+* Register for events.
+* View registration status.
+* Receive event notifications.
+
+6.Admin Module
+
+* Manage events.
+* View and manage registered participants.
+* Update event information.
+* Monitor registrations.
+* Generate reports.
+* Send notifications to participants.
+
+7. Technologies Used
+
+ Frontend
+
+* HTML
+* CSS
+* JavaScript
+
+ Backend
+
+* PHP
+
+ Database
+
+* MySQL
+
+ Development Tools
+
+* Visual Studio Code
+* XAMPP
+* Web Browser
+
+8. Benefits
+
+* Saves time and effort.
+* Reduces manual errors.
+* Improves data management.
+* Provides quick access to event information.
+* Enhances communication between organizers and participants.
+* Supports efficient event planning and monitoring.
+
+9.Future Enhancements
+
+* Mobile application integration.
+* Online payment gateway support.
+* QR code-based event entry.
+* Email and SMS notifications.
+* Cloud-based deployment.
+* Advanced analytics and reporting features.
+
+10. Conclusion
+
+The Event Registration Portal is an effective solution for managing event registrations and participant information. It simplifies the registration process, improves administrative efficiency, and provides a better experience for both organizers and participants. The system helps streamline event management through automation and centralized data handling.
